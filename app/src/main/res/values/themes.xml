@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shown while the app starts. -->
+    <style name="Theme.Wraith.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/wraith_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/wraith_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.Wraith</item>
+    </style>
+
+    <!-- The app's normal theme, used after the splash screen. -->
+    <style name="Theme.Wraith" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@color/wraith_background</item>
+        <item name="android:navigationBarColor">@color/wraith_background</item>
+    </style>
+</resources>
